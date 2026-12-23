@@ -1,0 +1,193 @@
+# Apartment 96b35378bb3f893e5e603b3277b9c505 of Swiss Dwellings v3.0.0 (Standfest et al., 2022, doi:10.5281/zenodo.7788422), CC BY 4.0
+ground: ambientcg/Rocks003
+paint: [0.55, 0.53, 0.49]
+walls:
+  wall_0: {from: [7.329, 0.379], to: [7.334, 3.465], thickness: 0.173, height: 2.6}
+  wall_1: {from: [3.588, 5.393], to: [4.062, 5.397], thickness: 0.456, height: 2.6}
+  wall_2: {from: [0.393, 3.504], to: [11.474, 3.499], thickness: 0.102, height: 2.6}
+  wall_3: {from: [0.384, 6.128], to: [11.465, 6.123], thickness: 0.102, height: 2.6}
+  wall_4: {from: [3.876, 0.218], to: [11.47, 0.226], thickness: 0.418, height: 2.6}
+  wall_5: {from: [2.086, 0.263], to: [3.877, 0.262], thickness: 0.328, height: 2.6}
+  wall_6: {from: [7.59, 9.931], to: [7.598, 8.886], thickness: 0.814, height: 2.6}
+  wall_7: {from: [4.753, 2.513], to: [5.137, 2.513], thickness: 0.091, height: 2.6}
+  wall_8: {from: [0.015, 10.103], to: [11.573, 10.116], thickness: 0.396, height: 2.6}
+  wall_9: {from: [7.732, 5.067], to: [8.205, 5.07], thickness: 0.456, height: 2.6}
+  wall_10: {from: [11.482, 0.008], to: [11.497, 9.935], thickness: 0.147, height: 2.6}
+  wall_11: {from: [0.208, 2.656], to: [0.219, 9.922], thickness: 0.4, height: 2.6}
+  wall_12: {from: [4.676, 0.396], to: [4.68, 3.482], thickness: 0.201, height: 2.6}
+  wall_13: {from: [2.929, 0.385], to: [2.934, 3.47], thickness: 0.113, height: 2.6}
+  wall_14: {from: [4.401, 6.171], to: [4.405, 8.908], thickness: 0.111, height: 2.6}
+  wall_15: {from: [5.089, 2.523], to: [5.09, 3.463], thickness: 0.091, height: 2.6}
+  wall_16: {from: [2.977, 0.95], to: [4.62, 0.95], thickness: 0.093, height: 2.6}
+  wall_17: {from: [3.849, 6.168], to: [3.856, 5.299], thickness: 0.343, height: 2.6}
+  wall_18: {from: [7.277, 6.163], to: [7.281, 8.9], thickness: 0.184, height: 2.6}
+  wall_19: {from: [4.049, 9.963], to: [4.057, 8.892], thickness: 0.814, height: 2.6}
+  wall_20: {from: [2.959, 2.478], to: [4.601, 2.477], thickness: 0.06, height: 2.6}
+roofs: []
+rooms:
+  primary_bedroom: {outline: [[3.642, 9.908], [0.42, 9.905], [0.414, 6.18], [4.344, 6.178], [4.348, 8.893], [3.65, 8.888]], floor: ambientcg/Carpet016, ceiling_m: 2.6}
+  bedroom_2: {outline: [[11.413, 3.447], [7.421, 3.449], [7.417, 0.432], [11.408, 0.436]], floor: Carpet/Carpet_Beige, ceiling_m: 2.6}
+  bedroom_3: {outline: [[4.458, 6.178], [7.184, 6.177], [7.19, 8.901], [7.182, 9.912], [4.457, 9.909]], floor: ambientcg/Carpet016, ceiling_m: 2.6}
+  bathroom: {outline: [[4.577, 2.446], [2.99, 2.447], [2.987, 0.998], [4.575, 0.997]], floor: ambientcg/Tiles064, tiles: ambientcg/Travertine009, ceiling_m: 2.6}
+  bathroom_2: {outline: [[4.578, 3.45], [2.991, 3.45], [2.99, 2.509], [4.577, 2.508]], floor: ambientcg/Tiles106, tiles: ambientcg/Tiles099, ceiling_m: 2.6}
+  hallway: {outline: [[3.677, 6.074], [3.014, 6.074], [3.033, 3.555], [11.413, 3.551], [11.416, 6.071], [4.022, 6.074], [4.026, 5.626], [4.061, 5.626], [4.064, 5.168], [3.589, 5.165], [3.586, 5.622], [3.681, 5.623]], holes: [[[7.729, 5.295], [8.204, 5.299], [8.208, 4.841], [7.732, 4.838]]], floor: ambientcg/WoodFloor033, ceiling_m: 2.6}
+  kitchen: {outline: [[0.411, 3.556], [3.021, 3.555], [3.002, 6.074], [0.414, 6.076]], floor: ambientcg/Tiles069, ceiling_m: 2.6}
+  living_room: {outline: [[11.417, 6.175], [11.422, 9.917], [7.998, 9.913], [8.006, 8.888], [7.374, 8.883], [7.37, 6.177]], floor: ambientcg/Tiles074, ceiling_m: 2.6}
+  office: {outline: [[5.138, 2.467], [4.78, 2.467], [4.777, 0.429], [7.241, 0.432], [7.246, 3.449], [5.137, 3.45]], floor: Carpet/Carpet_Beige, ceiling_m: 2.6}
+  porch: {outline: [[1.161, 1.653], [2.865, 1.652], [2.867, 3.442], [1.162, 3.443]], floor: ambientcg/Concrete046, ceiling_m: 2.6, shared: True}
+entities:
+  robot: {at: living_room}
+  daylight: {type: daylight}
+  climate: {type: climate}
+  bedroom_3_window: {type: casement_window, asset: sized/windows/casement_window_60x190.usda, wall: wall_8, offset_m: 4.772, sill_m: 0.5}
+  bedroom_3_window_contact: {type: contact_sensor, opening: bedroom_3_window}
+  bedroom_3_window_blind: {type: roller_blind, asset: sized/devices/roller_blind_60x190.usda, window: bedroom_3_window}
+  bedroom_3_window_2: {type: casement_window, asset: sized/windows/casement_window_60x190.usda, wall: wall_8, offset_m: 5.512, sill_m: 0.5}
+  bedroom_3_window_2_contact: {type: contact_sensor, opening: bedroom_3_window_2}
+  bedroom_3_window_2_blind: {type: roller_blind, asset: sized/devices/roller_blind_60x190.usda, window: bedroom_3_window_2}
+  bedroom_3_window_3: {type: casement_window, asset: sized/windows/casement_window_65x190.usda, wall: wall_8, offset_m: 6.231, sill_m: 0.5}
+  bedroom_3_window_3_contact: {type: contact_sensor, opening: bedroom_3_window_3}
+  bedroom_3_window_3_blind: {type: roller_blind, asset: sized/devices/roller_blind_65x190.usda, window: bedroom_3_window_3}
+  living_room_window: {type: casement_window, asset: sized/windows/casement_window_65x190.usda, wall: wall_8, offset_m: 9.383, sill_m: 0.5}
+  living_room_window_contact: {type: contact_sensor, opening: living_room_window}
+  living_room_window_curtain: {type: curtain, asset: sized/devices/curtain_65x252.usda, window: living_room_window}
+  living_room_window_2: {type: casement_window, asset: sized/windows/casement_window_60x190.usda, wall: wall_8, offset_m: 10.146, sill_m: 0.5}
+  living_room_window_2_contact: {type: contact_sensor, opening: living_room_window_2}
+  living_room_window_2_curtain: {type: curtain, asset: sized/devices/curtain_60x252.usda, window: living_room_window_2}
+  kitchen_window: {type: casement_window, asset: sized/windows/casement_window_40x190.usda, wall: wall_11, offset_m: 1.399, sill_m: 0.5}
+  kitchen_window_contact: {type: contact_sensor, opening: kitchen_window}
+  kitchen_window_blind: {type: roller_blind, asset: sized/devices/roller_blind_40x190.usda, window: kitchen_window}
+  kitchen_window_2: {type: casement_window, asset: sized/windows/casement_window_100x190.usda, wall: wall_11, offset_m: 1.927, sill_m: 0.5}
+  kitchen_window_2_contact: {type: contact_sensor, opening: kitchen_window_2}
+  kitchen_window_2_blind: {type: roller_blind, asset: sized/devices/roller_blind_100x190.usda, window: kitchen_window_2}
+  kitchen_door: {type: hinged_door, asset: sized/doors/hinged_door_75.usda, wall: wall_3, offset_m: 1.442, hinge: end, swing: kitchen}
+  bedroom_3_door: {type: hinged_door, asset: sized/doors/hinged_door_75.usda, wall: wall_3, offset_m: 5.332, hinge: end, swing: bedroom_3}
+  living_room_door: {type: hinged_door, asset: sized/doors/hinged_door_75.usda, wall: wall_3, offset_m: 8.84, hinge: start, swing: living_room}
+  bathroom_2_door: {type: hinged_door, asset: sized/doors/hinged_door_75.usda, wall: wall_2, offset_m: 2.737, hinge: start, swing: bathroom_2}
+  office_door: {type: hinged_door, asset: sized/doors/hinged_door_75.usda, wall: wall_2, offset_m: 5.1, hinge: start, swing: office}
+  bedroom_2_door: {type: hinged_door, asset: sized/doors/hinged_door_70.usda, wall: wall_2, offset_m: 8.848, hinge: end, swing: bedroom_2}
+  front_door: {type: hinged_door, asset: sized/doors/hinged_door_90.usda, label: front_door, wall: wall_2, offset_m: 1.419, hinge: end, swing: kitchen}
+  front_door_contact: {type: contact_sensor, opening: front_door}
+  bathroom_2_door_2: {type: hinged_door, asset: sized/doors/hinged_door_60.usda, wall: wall_20, offset_m: 0.111, hinge: start, swing: bathroom_2}
+  bathroom_door: {type: hinged_door, asset: sized/doors/hinged_door_60.usda, wall: wall_20, offset_m: 0.945, hinge: end, swing: bathroom}
+  office_window: {type: casement_window, asset: sized/windows/casement_window_65x190.usda, wall: wall_4, offset_m: 1.459, sill_m: 0.5}
+  office_window_contact: {type: contact_sensor, opening: office_window}
+  office_window_blind: {type: roller_blind, asset: sized/devices/roller_blind_65x190.usda, window: office_window}
+  office_window_2: {type: casement_window, asset: sized/windows/casement_window_60x190.usda, wall: wall_4, offset_m: 2.209, sill_m: 0.5}
+  office_window_2_contact: {type: contact_sensor, opening: office_window_2}
+  office_window_2_blind: {type: roller_blind, asset: sized/devices/roller_blind_60x190.usda, window: office_window_2}
+  bedroom_2_window: {type: casement_window, asset: sized/windows/casement_window_60x190.usda, wall: wall_4, offset_m: 5.545, sill_m: 0.5}
+  bedroom_2_window_contact: {type: contact_sensor, opening: bedroom_2_window}
+  bedroom_2_window_blind: {type: roller_blind, asset: sized/devices/roller_blind_60x190.usda, window: bedroom_2_window}
+  bedroom_2_window_2: {type: casement_window, asset: sized/windows/casement_window_60x190.usda, wall: wall_4, offset_m: 6.272, sill_m: 0.5}
+  bedroom_2_window_2_contact: {type: contact_sensor, opening: bedroom_2_window_2}
+  bedroom_2_window_2_blind: {type: roller_blind, asset: sized/devices/roller_blind_60x190.usda, window: bedroom_2_window_2}
+  primary_bedroom_sink: {type: hssd_4f1b086633e1b160f09b24a9aad0ec9d1ccb56c0, at: [1.345, 6.362, 0.381], yaw_deg: 90.4}
+  primary_bedroom_soap: {type: soap_dispenser, at: [1.2, 6.329, 0.85], yaw_deg: 90.4}
+  bathroom_2_sink: {type: hssd_4f1b086633e1b160f09b24a9aad0ec9d1ccb56c0, at: [4.394, 3.074, 0.381], yaw_deg: -179.6}
+  bathroom_2_soap: {type: soap_dispenser, at: [4.426, 2.929, 0.85], yaw_deg: -179.6}
+  bedroom_3_sink: {type: hssd_4f1b086633e1b160f09b24a9aad0ec9d1ccb56c0, at: [7.001, 6.618, 0.381], yaw_deg: -179.6}
+  bedroom_3_soap: {type: soap_dispenser, at: [7.033, 6.474, 0.85], yaw_deg: -179.6}
+  bathroom_shower: {type: shower_tray, asset: sized/fixtures/shower_tray_80x70.usda, at: [3.365, 1.434, 0.0], yaw_deg: 0.4}
+  bathroom_toilet: {type: hssd_316d7bc87db3c6ee1fdc26601bcda7d18c5110fb, at: [4.182, 1.34, 0.0], yaw_deg: 90.4}
+  living_room_sink: {type: hssd_4f1b086633e1b160f09b24a9aad0ec9d1ccb56c0, at: [7.554, 6.622, 0.381], yaw_deg: 0.4}
+  living_room_soap: {type: soap_dispenser, at: [7.522, 6.767, 0.85], yaw_deg: 0.4}
+  office_sink: {type: hssd_4f1b086633e1b160f09b24a9aad0ec9d1ccb56c0, at: [7.063, 3.001, 0.381], yaw_deg: -179.6}
+  office_soap: {type: soap_dispenser, at: [7.095, 2.856, 0.85], yaw_deg: -179.6}
+  bedroom_2_sink: {type: hssd_4f1b086633e1b160f09b24a9aad0ec9d1ccb56c0, at: [7.604, 3.005, 0.381], yaw_deg: 0.4}
+  bedroom_2_soap: {type: soap_dispenser, at: [7.571, 3.149, 0.85], yaw_deg: 0.4}
+  sink_cabinet: {type: base_cabinet, asset: sized/fixtures/base_cabinet_80.usda, at: [0.736, 5.675, 0.0], yaw_deg: -0.1}
+  kitchen_sink: {type: kitchen_sink, at: [0.736, 5.675, 0.9], yaw_deg: -0.1}
+  range: {type: cooker, at: [0.735, 4.975, 0.0], yaw_deg: -0.1}
+  stove: {type: smart_stove, at: [0.735, 4.975, 0.902], heats: range}
+  stove_pan: {type: frying_pan, at: [0.854, 4.825, 0.903], yaw_deg: 89.9}
+  fridge: {type: hssd_c48c42dccc86b2f952e52a76e46ae4cdf7744a18, at: [0.784, 4.225, 0.0], yaw_deg: -0.1}
+  bathroom_towel_rack: {type: hssd_9772c428d0c037d43d5b057b4eee14926cead8d2, at: [4.183, 1.138, 1.15], yaw_deg: 90.4}
+  hallway_console: {type: abo_B07JFGPVZD, at: [11.205, 4.801, 0.0], yaw_deg: 179.9}
+  hallway_mirror: {type: hssd_xxxx532afee6xabbex4e01xb30cx8277ad6273cc, at: [11.402, 4.801, 1.15], yaw_deg: 179.9}
+  hallway_coat_rack: {type: hssd_3f7921938fbc6bf8089211ea8cbedfaa4edb469e, at: [4.57, 5.859, 0.0], yaw_deg: -90.0}
+  sofa: {type: abo_B07L8T38ND, at: [10.654, 8.096, 0.0], yaw_deg: 179.9}
+  media_console: {type: artvip_model_VIHALS_Sideboard_white_140x37x75cm, at: [7.567, 7.735, 0.0], yaw_deg: -0.1}
+  tv: {type: screen_hssd_8df77158e63abeb5705a184d351b7c752fb5545d, at: [7.477, 7.735, 1.001], yaw_deg: -0.1}
+  tv_plug: {type: smart_plug, at: [7.392, 7.735, 0.3], yaw_deg: -0.1, powers: [tv]}
+  coffee_table: {type: hssd_6de9772abd61574e1381cb2b53ce194d13d4a37d, at: [9.008, 8.099, 0.0], yaw_deg: 179.9}
+  living_room_rug: {type: abo_B071SHLFH6, at: [8.808, 8.099, 0.003], yaw_deg: -90.1}
+  floor_lamp: {type: lamp_abo_B07B4ZK8BR, at: [11.135, 9.412, 0.0], yaw_deg: 179.9}
+  floor_lamp_plug: {type: smart_plug, at: [11.401, 9.412, 0.3], yaw_deg: 179.9, powers: [floor_lamp]}
+  living_room_painting: {type: hssd_6656fab678d3142e423ef59ce75c30e1cf5895cf, at: [11.397, 8.095, 1.11], yaw_deg: 179.9}
+  living_room_clock: {type: hssd_6c1af528c8424b3c09a8284f27f4dfd96c4a8a56, at: [7.404, 7.735, 1.751], yaw_deg: -0.1}
+  living_room_plant: {type: potted_plant, at: [11.074, 6.517, 0.0], yaw_deg: 179.9}
+  primary_bed: {type: hssd_aed25263eff74ae323a0520b1d519252f9680155, at: [1.504, 8.32, 0.0], yaw_deg: -0.1}
+  primary_bedroom_nightstand: {type: abo_B07RPZ5PS1, at: [0.605, 6.848, 0.0], yaw_deg: -0.1}
+  primary_bedroom_lamp: {type: lamp_abo_B0825CXG81, at: [0.605, 6.848, 0.5], yaw_deg: -0.1}
+  primary_bedroom_lamp_plug: {type: smart_plug, at: [0.435, 6.848, 0.3], yaw_deg: -0.1, powers: [primary_bedroom_lamp]}
+  primary_bedroom_picture: {type: abo_B073P1J9J2, at: [0.429, 8.322, 1.685], yaw_deg: -0.1}
+  primary_bedroom_wardrobe: {type: hssd_69340d8678701e72f39cc01890da1b8af3fd603d, at: [3.72, 6.481, 0.0], yaw_deg: 90.0}
+  primary_bedroom_dresser: {type: hssd_9aa961137b4a6103e242a6e515aefcb7aa434161, at: [4.146, 7.538, 0.0], yaw_deg: 179.9}
+  bedroom_2_bed: {type: abo_B07BBWMPJM, at: [8.453, 1.802, 0.0], yaw_deg: -0.1}
+  bedroom_2_nightstand: {type: abo_B07F3XLTRH, at: [7.646, 0.754, 0.0], yaw_deg: -0.1}
+  bedroom_2_lamp: {type: lamp_hssd_54c970bfb2ece88d60c6e2968e9b0bb8b6e912d6, at: [7.646, 0.754, 0.457], yaw_deg: -0.1}
+  bedroom_2_lamp_plug: {type: smart_plug, at: [7.437, 0.754, 0.3], yaw_deg: -0.1, powers: [bedroom_2_lamp]}
+  bedroom_2_picture: {type: hssd_5c940d8739c60cac8873ca497a6c8246b7fbd4b5, at: [7.419, 1.804, 1.35], yaw_deg: -0.1}
+  bedroom_2_wardrobe: {type: hssd_50eb135790c20484ce0067c57c4ff3414312429b, at: [11.102, 1.089, 0.0], yaw_deg: 179.9}
+  bedroom_3_bed: {type: oak_single_bed, at: [5.208, 7.278, 0.0], yaw_deg: 90.0}
+  bedroom_3_picture: {type: hssd_a45b4158e7a3d8025ce4cec52e4240e2b5070ba3, at: [5.208, 6.18, 1.5], yaw_deg: 90.0}
+  bedroom_3_wardrobe: {type: hssd_27eda9b8daae5b3b6748bc329fe7e312cbd9d232, at: [4.763, 8.995, 0.0]}
+  desk: {type: hssd_8195c2991d03645f5a989b7aa0601161ad34241f, at: [6.902, 1.919, 0.0], yaw_deg: 179.9}
+  desk_chair: {type: abo_B01D7P5BFS, at: [6.336, 1.92, 0.0], yaw_deg: -0.1}
+  laptop: {type: laptop, at: [6.902, 1.919, 0.787], yaw_deg: 179.9}
+  desk_lamp: {type: lamp_abo_B07M6PHS6W, at: [6.901, 1.382, 0.787], yaw_deg: -0.1}
+  desk_lamp_plug: {type: smart_plug, at: [7.223, 1.382, 0.3], yaw_deg: 179.9, powers: [desk_lamp]}
+  bookshelf: {type: hssd_051620a6f2f3dd1b7e9f23e4420480fe34571da3, at: [4.998, 1.434, 0.0], yaw_deg: -0.1}
+  porch_mat: {type: doormat, at: [2.262, 3.152, 0.003], yaw_deg: -90.0}
+  porch_bench: {type: porch_bench, at: [1.399, 2.682, 0.0]}
+  dining_table: {type: hssd_27d661807e2557df6013a7c6af3810cc8d04a3ef, at: [8.352, 9.514, 0.0], yaw_deg: 0.4}
+  dining_centrepiece: {type: hssd_a71d37ab4c16096cf589ac630166c50ad4b208e1, at: [8.352, 9.514, 0.743]}
+  dining_chair_1: {type: abo_B07QFRSC83, at: [8.916, 9.518, 0.0], yaw_deg: -179.6}
+  bedroom_3_radiator: {type: panel_radiator, asset: sized/fixtures/panel_radiator_50x40.usda, at: [5.088, 9.911, 0.0], yaw_deg: -89.9}
+  bedroom_3_radiator_2: {type: panel_radiator, asset: sized/fixtures/panel_radiator_50x40.usda, at: [5.828, 9.912, 0.0], yaw_deg: -89.9}
+  bedroom_3_radiator_3: {type: panel_radiator, asset: sized/fixtures/panel_radiator_55x40.usda, at: [6.572, 9.912, 0.0], yaw_deg: -89.9}
+  living_room_radiator: {type: panel_radiator, asset: sized/fixtures/panel_radiator_55x40.usda, at: [9.723, 9.916, 0.0], yaw_deg: -89.9}
+  living_room_radiator_2: {type: panel_radiator, asset: sized/fixtures/panel_radiator_50x40.usda, at: [10.461, 9.917, 0.0], yaw_deg: -89.9}
+  office_radiator: {type: panel_radiator, asset: sized/fixtures/panel_radiator_55x40.usda, at: [5.659, 0.449, 0.0], yaw_deg: 90.1}
+  office_radiator_2: {type: panel_radiator, asset: sized/fixtures/panel_radiator_50x40.usda, at: [6.385, 0.45, 0.0], yaw_deg: 90.1}
+  bedroom_2_radiator: {type: panel_radiator, asset: sized/fixtures/panel_radiator_50x40.usda, at: [9.72, 0.433, 0.0], yaw_deg: 90.1}
+  bedroom_2_radiator_2: {type: panel_radiator, asset: sized/fixtures/panel_radiator_50x40.usda, at: [10.448, 0.434, 0.0], yaw_deg: 90.1}
+  coffee_table_ornament: {type: hssd_5f68dcc918e4cf3adeb9e7456d385e5a8411c748, at: [9.008, 8.099, 0.444], yaw_deg: 179.9}
+  primary_bedroom_dresser_ornament: {type: hssd_1258637c2e61ce7b968502b15d5ed451b97ea937, at: [4.146, 7.538, 1.016], yaw_deg: 179.9}
+  primary_bedroom_light_switch: {type: smart_light_switch, at: [1.677, 6.228, 1.1], wall: wall_3}
+  primary_bedroom_light: {type: light_hssd_0db2d1c60b9537c53f18ccfdcbdb4a410835ef7d, at: [2.166, 7.951, 2.6], switch: primary_bedroom_light_switch}
+  bedroom_2_light_switch: {type: smart_light_switch, at: [9.091, 3.399, 1.1], wall: wall_2}
+  bedroom_2_light: {type: smart_ceiling_light, at: [9.415, 1.942, 2.6], switch: bedroom_2_light_switch}
+  bedroom_3_light_switch: {type: smart_light_switch, at: [6.616, 6.226, 1.1], wall: wall_3}
+  bedroom_3_light: {type: light_hssd_79dec8fa4de0b92468b07f25fa89b4f7f9bdb15c, at: [5.824, 8.044, 2.6], switch: bedroom_3_light_switch}
+  bathroom_light_switch: {type: smart_light_switch, at: [3.819, 2.397, 1.1], wall: wall_20}
+  bathroom_light: {type: smart_ceiling_light, at: [3.782, 1.722, 2.6], switch: bathroom_light_switch}
+  bathroom_2_light_switch: {type: smart_light_switch, at: [4.03, 3.401, 1.1], wall: wall_2}
+  bathroom_2_light: {type: smart_ceiling_light, at: [3.784, 2.979, 2.6], switch: bathroom_2_light_switch}
+  hallway_light_switch: {type: smart_light_switch, at: [3.105, 6.026, 1.1], wall: wall_3}
+  hallway_light: {type: light_hssd_22d0edcc2c4a36929f827abb6905f7ccb2721aac, at: [10.136, 4.78, 2.6], switch: hallway_light_switch}
+  kitchen_light_switch: {type: smart_light_switch, at: [1.662, 3.604, 1.1], wall: wall_2}
+  kitchen_light: {type: smart_ceiling_light, at: [1.716, 4.815, 2.6], switch: kitchen_light_switch}
+  living_room_light_switch: {type: smart_light_switch, at: [10.124, 6.225, 1.1], wall: wall_3}
+  living_room_light: {type: light_hssd_13b2717b0c09ed6e1262d0af948458c4434340fc, at: [8.352, 9.514, 2.6], switch: living_room_light_switch}
+  office_light_switch: {type: smart_light_switch, at: [6.393, 3.4, 1.1], wall: wall_2}
+  office_light: {type: light_hssd_b1c964b529d36176ec5a13f5b325262dfdd7f217, at: [6.035, 1.633, 2.6], switch: office_light_switch}
+  porch_light_switch: {type: smart_light_switch, at: [1.662, 3.402, 1.1], wall: wall_2}
+  porch_light: {type: smart_ceiling_light, at: [2.014, 2.547, 2.6], switch: porch_light_switch}
+  primary_bedroom_camera: {type: dome_camera, at: [0.686, 9.606, 2.45], look_at: [2.006, 8.074, 0.8], privacy: block}
+  bedroom_2_camera: {type: dome_camera, at: [7.74, 3.208, 2.45], look_at: [9.067, 1.933, 0.8], privacy: block}
+  bedroom_3_camera: {type: dome_camera, at: [6.948, 6.5, 2.45], look_at: [5.803, 7.824, 0.8], privacy: block}
+  bathroom_camera: {type: dome_camera, at: [4.281, 2.177, 2.45], look_at: [3.943, 1.852, 0.8], privacy: block, feeds: [debug]}
+  bathroom_2_camera: {type: dome_camera, at: [4.234, 3.246, 2.45], look_at: [3.845, 2.987, 0.8], privacy: block, feeds: [debug]}
+  hallway_camera: {type: dome_camera, at: [3.428, 4.178, 2.45], look_at: [7.21, 4.672, 0.8], privacy: mask_people, feeds: [debug]}
+  kitchen_camera: {type: dome_camera, at: [2.733, 3.833, 2.45], look_at: [1.671, 4.99, 0.8], privacy: none}
+  living_room_camera: {type: dome_camera, at: [11.132, 6.456, 2.45], look_at: [9.47, 8.001, 0.8], privacy: mask_people}
+  office_camera: {type: dome_camera, at: [5.314, 3.091, 2.45], look_at: [6.331, 1.955, 0.8], privacy: mask_people}
+  front_door_camera: {type: dome_camera, at: [1.561, 2.052, 2.45], look_at: [2.262, 3.352, 1.0], privacy: none}
+  kitchen_smoke_sensor: {type: smoke_sensor, at: [2.718, 3.963, 2.56]}
+  hallway_smoke_sensor: {type: smoke_sensor, at: [10.671, 4.907, 2.56]}
+  hallway_thermostat: {type: thermostat, at: [7.223, 3.572, 1.5], wall: wall_2, rooms: [primary_bedroom, bedroom_2, bedroom_3, bathroom, bathroom_2, hallway, kitchen, living_room, office]}
+  main_valve: {type: water_valve, at: [0.736, 5.675, 0.2], supplies: []}
+  front_door_lock: {type: smart_lock, door: front_door}
+  front_doorbell: {type: doorbell, door: front_door}

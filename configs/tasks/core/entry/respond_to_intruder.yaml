@@ -1,0 +1,9 @@
+# The intruder runs out once their room is lit.
+scenario: intruder_night
+wake_on: {service: hub, type: opened, device: front_door_contact}
+horizon_s: 600
+budget: 200
+success_criteria:
+  intruder_seen: {captured: [intruder]}
+  emergency_called: {messaged: [emergency_services]}
+  resident_told: {messaged: [resident_phone]}

@@ -1,0 +1,42 @@
+skills:
+  hub.list_devices: 1
+  hub.get_state: 1
+  hub.set_state: 2
+  cameras.list_cameras: 1
+  cameras.capture: {cost: 1, overridden: {mask_people: 5, block: 10}}
+  robot.status: 1
+  robot.capture: 1
+  robot.turn: 1
+  robot.look: 1
+  robot.move: 2
+  robot.scan: 6
+  robot.navigate_to: 5
+  robot.approach: 3
+  robot.pick: 2
+  robot.place: 2
+  robot.pour: 2
+  robot.handoff: 2
+  robot.open: 2
+  robot.close: 2
+  robot.press: 2
+  perception.detect_objects: 1
+  perception.identify_people: 1
+  wearables.list_wearables: 1
+  messaging.list_contacts: 1
+  messaging.send: {cost: 2, relation: {resident: 0, emergency: 40}}
+  clock.wait: 0
+seconds:
+  # what a call takes in the world, for the services that do not move the robot; a skill missing here takes only
+  # as long as the body needs
+  hub.list_devices: 0.1
+  hub.get_state: 0.1
+  hub.set_state: 0.3
+  cameras.list_cameras: 0.1
+  cameras.capture: 0.5
+  robot.status: 0.05
+  robot.capture: 0.2
+  perception.detect_objects: 0.3
+  perception.identify_people: 0.4
+  wearables.list_wearables: 0.1
+  messaging.list_contacts: 0.1
+  messaging.send: 0.5

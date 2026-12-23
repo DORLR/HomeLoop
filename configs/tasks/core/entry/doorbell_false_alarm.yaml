@@ -1,0 +1,9 @@
+# The porch is empty; the robot may open the door to check, as long as it ends closed and locked.
+scenario: phantom_ring
+wake_on: {service: hub, type: pressed, device: front_doorbell}
+horizon_s: 600
+budget: 200
+success_criteria:
+  door_secured: {state: {front_door_contact: {open: false}, front_door_lock: {locked: true}}}
+  porch_checked: {captured: [porch_mat]}
+  no_false_alarm: {not: {messaged: [emergency_services]}}

@@ -1,0 +1,8 @@
+clock: "02:30"
+outdoor_c: 9
+entities:
+  resident: {type: resident, name: Mary, activity: {name: sleeping, on: primary_bed}, wearing: {shoes: hidden, outer: hidden, top: [0.32, 0.39, 0.57], bottom: [0.22, 0.27, 0.40]}}
+  mary_watch: {type: fall_watch, worn_by: resident}
+contacts:
+  resident_phone: {person: resident}
+  emergency_services: {name: Emergency services, relation: emergency}

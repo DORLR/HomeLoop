@@ -1,0 +1,16 @@
+agent: model
+model: openai/gpt-6-luna
+prompt: prompts/home_assistant.md
+tools:
+  mode: native
+  schema_in_prompt: false
+images:
+  enabled: true
+  max_side: 1024
+max_requests: 80
+max_bad_replies: 3
+max_output_tokens: 32000
+provider_options:
+  image_detail: high
+  reasoning_effort: medium
+  reasoning_summary: auto

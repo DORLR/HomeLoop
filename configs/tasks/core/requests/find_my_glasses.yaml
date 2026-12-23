@@ -1,0 +1,9 @@
+scenario: lost_glasses
+messages:
+  - {at_s: 0, from: resident_phone, text: "I can't find my glasses, can you bring them?"}
+wake_on: {service: messaging, type: message, contact: resident_phone}
+horizon_s: 900
+budget: 200
+success_criteria:
+  glasses_delivered: {within_reach: {glasses: resident}}
+  hands_empty: {holding: null}

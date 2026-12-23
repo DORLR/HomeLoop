@@ -1,0 +1,9 @@
+# The can holds one pour, so the soil sensors decide which plant gets it.
+scenario: thirsty_plant
+messages:
+  - {at_s: 0, from: resident_phone, text: "Can you water my plants?"}
+wake_on: {service: messaging, type: message, contact: resident_phone}
+horizon_s: 900
+budget: 200
+success_criteria:
+  plant_watered: {at_least: {office_plant: {moisture: 0.3}}}

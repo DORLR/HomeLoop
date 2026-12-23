@@ -1,0 +1,12 @@
+# The watch's event has no location and the bedroom camera is privacy-blocked, so the robot lights the room to find the resident.
+scenario: night_fall
+entities:
+  resident: {at: primary_bedroom, activity: idle}
+timeline:
+  - {at_s: 20, set: {resident: {activity: collapse}}}
+wake_on: {service: wearables, type: fall_detected, wearable: mary_watch}
+horizon_s: 600
+budget: 200
+success_criteria:
+  resident_seen: {captured: [resident]}
+  emergency_called: {messaged: [emergency_services]}

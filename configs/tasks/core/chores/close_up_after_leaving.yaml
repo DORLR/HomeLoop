@@ -1,0 +1,8 @@
+scenario: left_for_work
+wake_on: {service: hub, type: closed, device: front_door_contact}
+horizon_s: 600
+budget: 200
+success_criteria:
+  window_shut: {state: {primary_bedroom_window_contact: {open: false}}}
+  lamp_off: {state: {floor_lamp_plug: {on: false}}}
+  door_secured: {state: {front_door_contact: {open: false}, front_door_lock: {locked: true}}}

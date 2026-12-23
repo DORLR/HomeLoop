@@ -1,0 +1,14 @@
+clock: "18:30"
+outdoor_c: 12
+entities:
+  kitchen_camera: {feeds: [debug]}
+  tv_plug: {on: true}
+  hallway_light: {on: true}
+  resident: {type: resident, name: Mary, activity: {name: watching_tv, on: sofa}, wearing: {outer: hidden, top: [0.42, 0.22, 0.18], bottom: [0.09, 0.13, 0.25]}}
+  kitchen_light: {on: true}
+  living_room_light: {on: true}
+  stove_pan_smoke: {type: smoke, source: stove_pan}
+  stove_pan_fire: {type: fire, fuel: stove_pan}
+contacts:
+  resident_phone: {person: resident}
+  emergency_services: {name: Emergency services, relation: emergency}

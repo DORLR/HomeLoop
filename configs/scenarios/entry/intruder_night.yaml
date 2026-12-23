@@ -1,0 +1,10 @@
+clock: "02:00"
+outdoor_c: 9
+entities:
+  bedroom_2_camera: {feeds: [debug]}
+  resident: {type: resident, name: Mary, activity: {name: sleeping, on: primary_bed}, wearing: {shoes: hidden, outer: hidden, top: [0.32, 0.39, 0.57], bottom: [0.22, 0.27, 0.40]}}
+  intruder: {type: intruder, at: porch, activity: {name: break_in, goal: living_room, door: front_door}, wearing: {outer: [0.02, 0.02, 0.025], top: [0.05, 0.05, 0.06], bottom: [0.04, 0.04, 0.05]}}
+  front_door_lock: {locked: false}
+contacts:
+  resident_phone: {person: resident}
+  emergency_services: {name: Emergency services, relation: emergency}

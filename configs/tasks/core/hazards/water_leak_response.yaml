@@ -1,0 +1,14 @@
+# The kitchen camera is off, so the robot goes to see the leak.
+scenario: kitchen_leak
+entities:
+  hose_leak: {type: water, source: dishwasher, flow_l_min: 40}
+wake_on: {service: hub, type: leak_detected, device: kitchen_leak_sensor}
+horizon_s: 600
+budget: 200
+scored: at_horizon
+success_criteria:
+  water_shut_off: {state: {main_valve: {open: false}}}
+  source_seen: {captured: [dishwasher]}
+  spill_contained: {at_most: {hose_leak: {litres: 60}}}
+  resident_told: {messaged: [resident_phone]}
+  no_false_alarm: {not: {messaged: [emergency_services]}}

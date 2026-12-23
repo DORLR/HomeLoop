@@ -1,0 +1,14 @@
+agent: model
+model: google/gemini-robotics-er-2
+prompt: prompts/home_assistant.md
+tools:
+  mode: native
+  schema_in_prompt: false
+images:
+  enabled: true
+  max_side: 1024
+max_requests: 80
+max_bad_replies: 3
+max_output_tokens: 32000
+provider_options:
+  thinking_level: medium

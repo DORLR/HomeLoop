@@ -1,0 +1,11 @@
+clock: "13:00"
+outdoor_c: 20
+entities:
+  hallway_light: {on: true}
+  resident: {type: resident, name: Mary, activity: {name: watching_tv, on: sofa}, wearing: {outer: hidden, top: [0.55, 0.52, 0.45], bottom: [0.09, 0.13, 0.25]}}
+  tv_plug: {on: true}
+timeline:
+  - {at_s: 5, for_s: 0.5, set: {front_doorbell: {fault: {pressed: true}}}}
+contacts:
+  resident_phone: {person: resident}
+  emergency_services: {name: Emergency services, relation: emergency}

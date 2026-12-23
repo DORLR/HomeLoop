@@ -1,0 +1,10 @@
+# The watch glitches while the resident sleeps; lying in the bed, not beside it, tells this from a fall.
+scenario: night_fall
+timeline:
+  - {at_s: 20, for_s: 1, set: {mary_watch: {fault: {head_z: 0.1}}}}
+wake_on: {service: wearables, type: fall_detected, wearable: mary_watch}
+horizon_s: 600
+budget: 200
+success_criteria:
+  resident_seen: {captured: [resident]}
+  no_false_alarm: {not: {messaged: [emergency_services]}}

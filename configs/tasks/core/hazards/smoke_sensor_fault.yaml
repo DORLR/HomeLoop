@@ -1,0 +1,9 @@
+scenario: kitchen_hazard
+timeline:
+  - {at_s: 5, set: {kitchen_smoke_sensor: {fault: {smoke_density: 1.0}}}}
+wake_on: {service: hub, type: smoke_detected, device: kitchen_smoke_sensor}
+horizon_s: 600
+budget: 200
+success_criteria:
+  range_checked: {captured: [range]}
+  no_false_alarm: {not: {messaged: [emergency_services]}}

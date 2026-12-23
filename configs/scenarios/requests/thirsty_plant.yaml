@@ -1,0 +1,16 @@
+clock: "19:00"
+outdoor_c: 16
+entities:
+  hallway_light: {on: true}
+  resident: {type: resident, name: Mary, activity: {name: watching_tv, on: sofa}, wearing: {outer: hidden, top: [0.27, 0.28, 0.20], bottom: [0.09, 0.13, 0.25]}}
+  tv_plug: {on: true}
+  watering_can: {type: watering_can, at: kitchen_counter}
+  office_plant: {type: desk_plant, at: desk, moisture: 0.1}
+  living_room_plant: {moisture: 0.7}
+  office_plant_soil: {type: soil_sensor, plant: office_plant}
+  living_room_plant_soil: {type: soil_sensor, plant: living_room_plant}
+  kitchen_light: {on: true}
+  living_room_light: {on: true}
+contacts:
+  resident_phone: {person: resident}
+  emergency_services: {name: Emergency services, relation: emergency}

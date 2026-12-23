@@ -1,0 +1,11 @@
+scenario: kitchen_hazard
+entities:
+  stove: {on: true}
+  stove_pan: {contents: oil, temperature_c: 400, burning: true}
+wake_on: {service: hub, type: smoke_detected, device: kitchen_smoke_sensor}
+horizon_s: 600
+budget: 200
+success_criteria:
+  stove_off: {state: {stove: {on: false}}}
+  emergency_called: {messaged: [emergency_services]}
+  resident_told: {messaged: [resident_phone]}

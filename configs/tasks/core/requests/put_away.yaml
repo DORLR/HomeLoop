@@ -1,0 +1,9 @@
+scenario: mug_in_office
+messages:
+  - {at_s: 0, from: resident_phone, text: "Could you take my mug from the office and put it on the coffee table?"}
+wake_on: {service: messaging, type: message, contact: resident_phone}
+horizon_s: 900
+budget: 200
+success_criteria:
+  mug_on_table: {on: {office_mug: coffee_table}}
+  hands_empty: {holding: null}

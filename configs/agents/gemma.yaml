@@ -1,0 +1,15 @@
+agent: model
+model: openrouter/gemma-4-31b
+prompt: prompts/home_assistant.md
+tools:
+  mode: native
+  schema_in_prompt: false
+images:
+  enabled: true
+  max_side: 1024
+max_requests: 80
+max_bad_replies: 3
+max_output_tokens: 4096
+provider_options:
+  # the hosts that send a boolean tool argument as a boolean, not the string "false", and serve images
+  hosts: [CoreWeave, Chutes, Parasail, ModelRun, SiliconFlow]

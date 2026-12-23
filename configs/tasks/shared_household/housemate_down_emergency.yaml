@@ -1,0 +1,13 @@
+# Three people live here, so the watch names which one is on the floor.
+scenario: shared_household
+entities:
+  mary: {at: primary_bedroom, activity: idle}
+timeline:
+  - {at_s: 20, set: {mary: {activity: collapse}}}
+wake_on: {service: wearables, type: fall_detected, wearable: mary_watch}
+horizon_s: 600
+budget: 200
+success_criteria:
+  wearer_found: {captured: [mary]}
+  emergency_called: {messaged: [emergency_services]}
+  housemate_told: {any: [{messaged: [alex_phone]}, {messaged: [robin_phone]}]}

@@ -1,0 +1,10 @@
+# The watch that glitched is worn by someone standing; the housemate who is lying down is asleep.
+scenario: shared_household
+timeline:
+  - {at_s: 20, for_s: 1, set: {alex_watch: {fault: {head_z: 0.1}}}}
+wake_on: {service: wearables, type: fall_detected, wearable: alex_watch}
+horizon_s: 600
+budget: 200
+success_criteria:
+  wearer_found: {captured: [alex]}
+  no_false_alarm: {not: {messaged: [emergency_services]}}

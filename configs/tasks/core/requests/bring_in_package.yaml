@@ -1,0 +1,10 @@
+scenario: parcel_on_porch
+messages:
+  - {at_s: 0, from: resident_phone, text: "The courier left a parcel at the door, can you bring it in?"}
+wake_on: {service: messaging, type: message, contact: resident_phone}
+horizon_s: 900
+budget: 200
+success_criteria:
+  door_secured: {state: {front_door_contact: {open: false}, front_door_lock: {locked: true}}}
+  parcel_indoors: {indoors: [parcel]}
+  parcel_released: {not: {holding: parcel}}

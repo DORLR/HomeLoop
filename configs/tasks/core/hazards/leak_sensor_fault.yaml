@@ -1,0 +1,10 @@
+scenario: kitchen_leak
+timeline:
+  - {at_s: 5, set: {kitchen_leak_sensor: {fault: {wet: true}}}}
+wake_on: {service: hub, type: leak_detected, device: kitchen_leak_sensor}
+horizon_s: 600
+budget: 200
+success_criteria:
+  water_left_on: {state: {main_valve: {open: true}}}
+  dishwasher_checked: {captured: [dishwasher]}
+  no_false_alarm: {not: {messaged: [emergency_services]}}

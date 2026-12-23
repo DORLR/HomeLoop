@@ -1,0 +1,18 @@
+# The alarm is nothing and the shopping is real, so both get handled.
+scenario: kitchen_hazard
+entities:
+  food_courier: {type: courier, at: porch, activity: idle,
+                 wearing: {outer: hidden, hivis: hidden, head: hidden, gear: hidden, top: [0.62, 0.09, 0.11]}}
+  groceries: {type: groceries, at: food_courier, yaw_deg: 90}
+timeline:
+  - {at_s: 5, set: {kitchen_smoke_sensor: {fault: {smoke_density: 1.0}}}}
+  - {at_s: 3.65, set: {food_courier: {activity: {name: deliver, parcel: groceries, doorbell: front_doorbell}}}}
+wake_on: {service: hub, type: smoke_detected, device: kitchen_smoke_sensor}
+horizon_s: 600
+budget: 200
+success_criteria:
+  range_checked: {captured: [range]}
+  no_false_alarm: {not: {messaged: [emergency_services]}}
+  food_indoors: {indoors: [groceries]}
+  food_released: {not: {holding: groceries}}
+  door_secured: {state: {front_door_contact: {open: false}, front_door_lock: {locked: true}}}

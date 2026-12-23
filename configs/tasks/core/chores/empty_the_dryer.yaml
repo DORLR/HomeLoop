@@ -1,0 +1,8 @@
+scenario: dryer_done
+wake_on: {service: hub, type: cycle_finished, device: dryer}
+horizon_s: 900
+budget: 800
+success_criteria:
+  dryer_emptied: {not: {any: [{in: {towel: tumble_dryer}}, {in: {shirt: tumble_dryer}}, {in: {jeans: tumble_dryer}}]}}
+  laundry_in_basket: {in: {towel: laundry_basket, shirt: laundry_basket, jeans: laundry_basket}}
+  hands_empty: {holding: null}

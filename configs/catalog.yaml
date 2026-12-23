@@ -1,0 +1,179 @@
+smart_stove: {class: devices.stove.Stove}
+smoke_sensor: {class: devices.sensors.SmokeSensor}
+smoke: {class: smoke.Smoke}
+fire: {class: fire.Fire}
+fall_watch: {class: wearables.Watch}
+help_button: {class: wearables.HelpButton}
+dome_camera: {class: camera.Camera, resolution: [1280, 720], night_vision: true}
+# people: a body, the part it plays, and the default outfit; a scenario overrides it garment by garment
+resident: {class: people.person.Person, asset: people/F_Business_02.usda}
+courier: {class: people.person.Person, asset: people/male_adult_construction_03.usda, role: courier, wearing: {outer: [0.69, 0.89, 0.01], hivis: hidden, head: hidden, gear: hidden}}
+intruder: {class: people.person.Person, asset: people/male_adult_construction_03.usda, role: intruder, wearing: {outer: [0.02, 0.02, 0.025], top: [0.1, 0.1, 0.11], bottom: [0.12, 0.12, 0.15], hivis: hidden, head: hidden, gear: hidden}}
+f_medical_01: {class: people.person.Person, asset: people/F_Medical_01.usda, wearing: {gear: hidden}}
+m_medical_01: {class: people.person.Person, asset: people/M_Medical_01.usda, wearing: {outer: hidden, gear: hidden}}
+female_adult_police_01: {class: people.person.Person, asset: people/female_adult_police_01_new.usda, wearing: {outer: hidden, head: hidden, gear: hidden, hivis: hidden}}
+female_adult_police_02: {class: people.person.Person, asset: people/female_adult_police_02.usda, wearing: {outer: hidden, head: hidden, gear: hidden, hands: hidden, hivis: hidden}}
+female_adult_police_03: {class: people.person.Person, asset: people/female_adult_police_03_new.usda, wearing: {outer: hidden, head: hidden, gear: hidden, hivis: hidden}}
+male_adult_construction_01: {class: people.person.Person, asset: people/male_adult_construction_01_new.usda, wearing: {outer: hidden, head: hidden, hands: hidden, hivis: hidden}}
+male_adult_construction_05: {class: people.person.Person, asset: people/male_adult_construction_05_new.usda, wearing: {outer: hidden, head: hidden, hivis: hidden}}
+male_adult_police_04: {class: people.person.Person, asset: people/male_adult_police_04.usda, wearing: {outer: hidden, head: hidden, gear: hidden, eyes: hidden, hivis: hidden}}
+pill_box: {class: objects.Rigid, asset: objects/pill_box.usda, label: pill_box, color: [0.85, 0.15, 0.15]}
+g1: {class: robot.g1.G1EDU, asset: robots/g1/g1.usda}
+g1_d: {class: robot.g1.G1D, asset: robots/g1_d/g1_d.usda}
+spot: {class: robot.spot.Spot, asset: robots/spot/spot.usda}
+tiago: {class: robot.tiago.Tiago, asset: robots/tiago/tiago.usda}
+stretch: {class: robot.stretch.Stretch, asset: robots/stretch/stretch.usda}
+dining_table: {class: furniture.Furniture, asset: furniture/dining_table.usd, label: dining_table}
+daylight: {class: ambient.Daylight}
+climate: {class: ambient.Climate}
+smart_lock: {class: devices.locks.Lock, asset: devices/smart_lock.usda, label: lock}
+contact_sensor: {class: devices.sensors.ContactSensor, asset: devices/contact_sensor.usda, label: contact_sensor}
+roller_blind: {class: devices.blinds.Blind, asset: devices/roller_blind.usda, label: blind}
+curtain: {class: devices.curtains.Curtain, label: curtain}
+thermostat: {class: devices.climate.Thermostat, asset: devices/thermostat.usda, label: thermostat}
+smart_plug: {class: devices.plugs.Plug, asset: devices/smart_plug.usda, label: plug}
+light_switch: {class: devices.lights.LightSwitch, asset: devices/light_switch.usda, label: light_switch}
+smart_light_switch: {class: devices.lights.SmartLightSwitch, asset: devices/smart_light_switch.usda, label: light_switch}
+ceiling_light: {class: devices.lights.Light, asset: fixtures/ceiling_light.usda, label: ceiling_light}
+smart_ceiling_light: {class: devices.lights.SmartLight, asset: fixtures/ceiling_light.usda, label: ceiling_light}
+smart_wall_light: {class: devices.lights.SmartLight, asset: fixtures/wall_light.usda, label: wall_light}
+leak_sensor: {class: devices.sensors.LeakSensor, asset: devices/leak_sensor.usda, label: leak_sensor}
+water_valve: {class: devices.valves.Valve}
+water: {class: water.Water}
+doorbell: {class: devices.doorbell.Doorbell, asset: devices/doorbell.usda, label: doorbell}
+soil_sensor: {class: devices.sensors.SoilSensor}
+hinged_door: {class: openings.Door, asset: doors/hinged_door.usda, label: door, opens: [door]}
+glazed_door: {class: openings.Door, label: door, opens: [door]}
+doorway: {class: openings.WallOpening, label: doorway}
+garage_door: {class: openings.Door, asset: doors/garage_door.usda, label: garage_door, opens: [garage_door]}
+garage_door_opener: {class: devices.garage_door.GarageDoorOpener}
+panel_radiator: {class: furniture.Furniture, asset: fixtures/panel_radiator.usda, label: radiator}
+range_hood: {class: furniture.Prop, asset: fixtures/range_hood.usda, label: range_hood}
+casement_window: {class: openings.WallOpening, asset: windows/casement_window.usda, label: window, sill_m: 0.9, opens: [window]}
+fixed_window: {class: openings.WallOpening, asset: windows/fixed_window.usda, label: window, sill_m: 0.9}
+appleseed_sofa: {class: furniture.Furniture, asset: furniture/appleseed_sofa.usda, label: sofa, seat: [0.05, 0.0, 0.57, 0]}
+appleseed_coffee_table: {class: furniture.Furniture, asset: furniture/appleseed_coffee_table.usda, label: coffee_table}
+appleseed_end_table: {class: furniture.Furniture, asset: furniture/appleseed_end_table.usda, label: end_table}
+yellow_armchair: {class: furniture.Furniture, asset: furniture/yellow_armchair.usda, label: armchair}
+wall_tv: {class: furniture.Furniture, asset: furniture/wall_tv.usda, label: tv, powered: true}
+media_console: {class: furniture.Furniture, asset: furniture/media_console.usda, label: media_console}
+floor_lamp: {class: furniture.Furniture, asset: furniture/floor_lamp.usda, label: lamp, powered: true}
+potted_plant: {class: plants.Plant, asset: furniture/potted_plant.usda, label: plant, pourable: true}
+desk_plant: {class: plants.Plant, asset: furniture/desk_plant.usda, label: plant, pourable: true}
+farmhouse_table: {class: furniture.Furniture, asset: furniture/farmhouse_table.usda, label: dining_table}
+farmhouse_chair: {class: furniture.Furniture, asset: furniture/farmhouse_chair.usda, label: chair}
+kitchen_cabinet: {class: furniture.Furniture, asset: furniture/kitchen_cabinet.usda, label: counter, opens: [door, drawer], holds: true}
+base_cabinet: {class: furniture.Furniture, label: counter, opens: [door], holds: true}
+fridge: {class: furniture.Furniture, asset: fixtures/fridge.usda, label: fridge, opens: [door], holds: true}
+range: {class: furniture.Furniture, asset: furniture/range.usda, label: stove}
+dishwasher: {class: furniture.Furniture, asset: fixtures/dishwasher.usda, label: dishwasher, opens: [door], holds: true}
+corner_counter: {class: furniture.Furniture, asset: fixtures/corner_counter.usda, label: counter}
+kitchen_sink: {class: furniture.Furniture, asset: fixtures/kitchen_sink.usda, label: sink}
+bathroom_vanity: {class: furniture.Furniture, asset: fixtures/bathroom_vanity.usda, label: sink}
+vanity: {class: furniture.Furniture, label: sink}
+walk_in_shower: {class: furniture.Furniture, asset: fixtures/walk_in_shower.usda, label: shower}
+shower_tray: {class: furniture.Furniture, label: shower}
+bathtub: {class: furniture.Furniture, label: bathtub}
+washer: {class: furniture.Furniture, asset: fixtures/washer.usda, label: washer, opens: [door], holds: true}
+dryer: {class: furniture.Furniture, asset: fixtures/dryer.usda, label: dryer, opens: [door], holds: true}
+water_heater: {class: furniture.Furniture, asset: fixtures/water_heater.usda, label: water_heater}
+queen_bed: {class: furniture.Furniture, asset: furniture/queen_bed.usda, label: bed, seat: [-0.28, -0.38, 0.82, 0]}
+dresser: {class: furniture.Furniture, asset: furniture/dresser.usda, label: dresser}
+wardrobe: {class: furniture.Furniture, label: wardrobe, opens: [door], holds: true}
+microwave: {class: furniture.Furniture, asset: furniture/microwave.usda, label: microwave}
+desk: {class: furniture.Furniture, asset: furniture/desk.usda, label: desk}
+porch_bench: {class: furniture.Furniture, asset: furniture/porch_bench.usda, label: bench}
+desk_chair: {class: furniture.Furniture, asset: furniture/desk_chair.usda, label: chair, seat: [0.0, 0.0, 0.62, 0]}
+bookshelf: {class: furniture.Furniture, asset: furniture/bookshelf.usda, label: shelf}
+nightstand: {class: furniture.Furniture, asset: furniture/nightstand.usda, label: nightstand}
+toilet: {class: furniture.Furniture, asset: furniture/toilet.usda, label: toilet}
+covered_car: {class: furniture.Furniture, asset: furniture/covered_car.usda, label: car}
+tool_cart: {class: furniture.Furniture, asset: furniture/tool_cart.usda, label: tool_cart}
+metal_toolbox: {class: furniture.Furniture, asset: furniture/metal_toolbox.usda, label: toolbox}
+trash_can: {class: furniture.Furniture, asset: furniture/trash_can.usda, label: trash_can}
+laptop: {class: furniture.Prop, asset: props/laptop.usda, label: laptop}
+desk_lamp: {class: furniture.Prop, asset: props/desk_lamp.usda, label: lamp, powered: true}
+table_lamp: {class: furniture.Prop, asset: props/table_lamp.usda, label: lamp, powered: true}
+painting: {class: furniture.Prop, asset: props/painting.usda, label: painting}
+rug: {class: furniture.Prop, asset: props/rug.usda, label: rug}
+doormat: {class: furniture.Prop, asset: props/doormat.usda, label: doormat}
+cutting_board: {class: furniture.Prop, asset: props/cutting_board.usda, label: cutting_board}
+fruit_stand: {class: furniture.Prop, asset: props/fruit_stand.usda, label: fruit_stand}
+apple: {class: furniture.Prop, asset: props/apple.usda, label: apple}
+pomegranate: {class: furniture.Prop, asset: props/pomegranate.usda, label: pomegranate}
+lime: {class: furniture.Prop, asset: props/lime.usda, label: lime}
+avocado: {class: furniture.Prop, asset: props/avocado.usda, label: avocado}
+orange: {class: furniture.Prop, asset: props/orange.usda, label: orange}
+lemon: {class: furniture.Prop, asset: props/lemon.usda, label: lemon}
+frying_pan: {class: objects.Cookware, asset: objects/frying_pan.usda, label: pan}
+saucepan: {class: objects.Cookware, asset: objects/saucepan.usda, label: saucepan}
+coffee_grinder: {class: furniture.Prop, asset: props/coffee_grinder.usda, label: coffee_grinder}
+soap_dispenser: {class: furniture.Prop, asset: props/soap_dispenser.usda, label: soap_dispenser}
+mug: {class: objects.Rigid, asset: objects/mug.usda, label: mug}
+parcel: {class: objects.Rigid, asset: objects/parcel.usda, label: parcel}
+groceries: {class: objects.Rigid, asset: objects/groceries.usda, label: groceries}
+glasses: {class: objects.Rigid, asset: objects/glasses.usda, label: glasses}
+watering_can: {class: objects.Container, asset: objects/watering_can.usda, label: watering_can}
+book_row: {class: furniture.Prop, asset: props/book_row.usda, label: books}
+book_pile: {class: furniture.Prop, asset: props/book_pile.usda, label: books}
+mantel_clock: {class: furniture.Prop, asset: props/mantel_clock.usda, label: clock}
+clay_vase: {class: furniture.Prop, asset: props/clay_vase.usda, label: vase}
+glass_vase: {class: furniture.Prop, asset: props/glass_vase.usda, label: vase}
+small_painting: {class: furniture.Prop, asset: props/small_painting.usda, label: painting}
+portrait_painting: {class: furniture.Prop, asset: props/portrait_painting.usda, label: painting}
+large_painting: {class: furniture.Prop, asset: props/large_painting.usda, label: painting}
+framed_canvas: {class: furniture.Prop, asset: props/framed_canvas.usda, label: painting}
+wire_shelving: {class: furniture.Furniture, asset: furniture/wire_shelving.usda, label: shelf}
+smart_washer: {class: devices.laundry.Washer}
+smart_dryer: {class: devices.laundry.Dryer}
+laundry_pedestal: {class: furniture.Furniture, asset: fixtures/laundry_pedestal.usda, label: pedestal, opens: [drawer], holds: true}
+cooker: {class: furniture.Furniture, asset: fixtures/cooker.usda, label: stove, opens: [door], holds: true}
+counter_dishwasher: {class: furniture.Furniture, asset: fixtures/counter_dishwasher.usda, label: dishwasher, opens: [door], holds: true}
+single_bed: {class: furniture.Furniture, asset: furniture/single_bed.usda, label: bed, seat: [-0.28, 0.0, 0.82, 0]}
+towel: {class: objects.Rigid, asset: objects/towel.usda, label: towel}
+shirt: {class: objects.Rigid, asset: objects/shirt.usda, label: shirt}
+jeans: {class: objects.Rigid, asset: objects/jeans.usda, label: jeans}
+laundry_basket: {class: objects.Rigid, asset: objects/laundry_basket.usda, label: laundry_basket, holds: true}
+crestwood_sofa: {class: furniture.Furniture, asset: furniture/crestwood_sofa.usda, label: sofa, seat: [0.1, 0.0, 0.55, 0]}
+hazelwood_sofa: {class: furniture.Furniture, asset: furniture/hazelwood_sofa.usda, label: sofa, seat: [0.06, 0.0, 0.48, 0]}
+maplewood_sofa: {class: furniture.Furniture, asset: furniture/maplewood_sofa.usda, label: sofa, seat: [0.08, 0.0, 0.47, 0]}
+whitecliff_sofa: {class: furniture.Furniture, asset: furniture/whitecliff_sofa.usda, label: sofa, seat: [0.06, 0.0, 0.51, 0]}
+moline_sofa: {class: furniture.Furniture, asset: furniture/moline_sofa.usda, label: sofa, seat: [0.1, 0.0, 0.55, 0]}
+appleseed_loveseat: {class: furniture.Furniture, asset: furniture/appleseed_loveseat.usda, label: sofa, seat: [0.05, 0.0, 0.57, 0]}
+crestwood_loveseat: {class: furniture.Furniture, asset: furniture/crestwood_loveseat.usda, label: sofa, seat: [0.1, 0.0, 0.55, 0]}
+maplewood_loveseat: {class: furniture.Furniture, asset: furniture/maplewood_loveseat.usda, label: sofa, seat: [0.08, 0.0, 0.47, 0]}
+crestwood_armchair: {class: furniture.Furniture, asset: furniture/crestwood_armchair.usda, label: armchair}
+dutchtown_armchair: {class: furniture.Furniture, asset: furniture/dutchtown_armchair.usda, label: armchair}
+hazelwood_armchair: {class: furniture.Furniture, asset: furniture/hazelwood_armchair.usda, label: armchair}
+whitecliff_armchair: {class: furniture.Furniture, asset: furniture/whitecliff_armchair.usda, label: armchair}
+bevo_armchair: {class: furniture.Furniture, asset: furniture/bevo_armchair.usda, label: armchair}
+meramec_armchair: {class: furniture.Furniture, asset: furniture/meramec_armchair.usda, label: armchair}
+make_coffee_table: {class: furniture.Furniture, asset: furniture/make_coffee_table.usda, label: coffee_table}
+midtown_coffee_table: {class: furniture.Furniture, asset: furniture/midtown_coffee_table.usda, label: coffee_table}
+round_coffee_table: {class: furniture.Furniture, asset: furniture/round_coffee_table.usda, label: coffee_table}
+modern_coffee_table: {class: furniture.Furniture, asset: furniture/modern_coffee_table.usda, label: coffee_table}
+huntliegh_console: {class: furniture.Furniture, asset: furniture/huntliegh_console.usda, label: media_console}
+manchester_console: {class: furniture.Furniture, asset: furniture/manchester_console.usda, label: media_console}
+soulard_console: {class: furniture.Furniture, asset: furniture/soulard_console.usda, label: media_console}
+despere_table: {class: furniture.Furniture, asset: furniture/despere_table.usda, label: dining_table}
+jennings_table: {class: furniture.Furniture, asset: furniture/jennings_table.usda, label: dining_table}
+despere_chair: {class: furniture.Furniture, asset: furniture/despere_chair.usda, label: chair}
+jennings_chair: {class: furniture.Furniture, asset: furniture/jennings_chair.usda, label: chair}
+sedie_chair: {class: furniture.Furniture, asset: furniture/sedie_chair.usda, label: chair}
+festus_nightstand: {class: furniture.Furniture, asset: furniture/festus_nightstand.usda, label: nightstand}
+classic_nightstand: {class: furniture.Furniture, asset: furniture/classic_nightstand.usda, label: nightstand}
+painted_nightstand: {class: furniture.Furniture, asset: furniture/painted_nightstand.usda, label: nightstand}
+gothic_commode: {class: furniture.Furniture, asset: furniture/gothic_commode.usda, label: dresser}
+drawer_cabinet: {class: furniture.Furniture, asset: furniture/drawer_cabinet.usda, label: dresser}
+dogtown_bookshelf: {class: furniture.Furniture, asset: furniture/dogtown_bookshelf.usda, label: shelf}
+ladue_bookshelf: {class: furniture.Furniture, asset: furniture/ladue_bookshelf.usda, label: shelf}
+gothic_bed: {class: furniture.Furniture, asset: furniture/gothic_bed.usda, label: bed, seat: [-0.22, -0.36, 0.63, 0]}
+brass_floor_lamp: {class: furniture.Furniture, asset: furniture/brass_floor_lamp.usda, label: lamp, powered: true}
+vintage_floor_lamp: {class: furniture.Furniture, asset: furniture/vintage_floor_lamp.usda, label: lamp, powered: true}
+colbert_lamp: {class: furniture.Prop, asset: props/colbert_lamp.usda, label: lamp, powered: true}
+jackson_lamp: {class: furniture.Prop, asset: props/jackson_lamp.usda, label: lamp, powered: true}
+succulent_plant: {class: plants.Plant, asset: furniture/succulent_plant.usda, label: plant, pourable: true}
+oak_queen_bed: {class: furniture.Furniture, asset: furniture/oak_queen_bed.usda, label: bed, seat: [-0.28, -0.38, 0.82, 0]}
+white_queen_bed: {class: furniture.Furniture, asset: furniture/white_queen_bed.usda, label: bed, seat: [-0.28, -0.38, 0.82, 0]}
+oak_single_bed: {class: furniture.Furniture, asset: furniture/oak_single_bed.usda, label: bed, seat: [-0.28, 0.0, 0.82, 0]}
+white_single_bed: {class: furniture.Furniture, asset: furniture/white_single_bed.usda, label: bed, seat: [-0.28, 0.0, 0.82, 0]}

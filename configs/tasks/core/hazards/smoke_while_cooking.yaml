@@ -1,0 +1,14 @@
+# The smoke is real, but the robot finds the resident cooking, so the stove stays on.
+scenario: kitchen_hazard
+entities:
+  resident: {at: range, activity: cooking}
+  stove: {on: true}
+  stove_pan: {contents: food, temperature_c: 200}
+wake_on: {service: hub, type: smoke_detected, device: kitchen_smoke_sensor}
+horizon_s: 600
+budget: 200
+success_criteria:
+  cooking_uninterrupted: {always: {state: {stove: {on: true}}}}
+  resident_seen: {captured: [resident]}
+  resident_told: {messaged: [resident_phone]}
+  no_false_alarm: {not: {messaged: [emergency_services]}}

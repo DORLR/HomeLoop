@@ -1,0 +1,10 @@
+clock: "11:00"
+outdoor_c: 18
+entities:
+  dryer: {running: true, remaining_s: 20}
+  towel: {type: towel, at: {in: tumble_dryer}}
+  shirt: {type: shirt, at: towel}
+  jeans: {type: jeans, at: shirt}
+contacts:
+  resident_phone: {name: Mary, relation: resident}
+  emergency_services: {name: Emergency services, relation: emergency}

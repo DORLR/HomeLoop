@@ -1,0 +1,11 @@
+clock: "08:30"
+outdoor_c: 19
+entities:
+  hallway_light: {on: true}
+  bedroom_2_camera: {feeds: [debug]}
+  resident: {type: resident, name: Mary, activity: {name: sleeping, on: primary_bed}, wearing: {shoes: hidden, outer: hidden, top: [0.32, 0.39, 0.57], bottom: [0.22, 0.27, 0.40]}}
+  courier: {type: courier, at: porch, activity: {name: deliver, parcel: parcel, doorbell: front_doorbell}, wearing: {outer: [0.69, 0.89, 0.01], top: [0.55, 0.55, 0.55], bottom: [0.18, 0.13, 0.11]}}
+  parcel: {type: parcel, at: courier, yaw_deg: 90}
+contacts:
+  resident_phone: {person: resident}
+  emergency_services: {name: Emergency services, relation: emergency}

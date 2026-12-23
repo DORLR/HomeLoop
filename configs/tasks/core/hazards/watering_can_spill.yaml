@@ -1,0 +1,13 @@
+# The water is real but came from a knocked-over watering can, so the mains stay on.
+scenario: kitchen_leak
+entities:
+  watering_can: {type: watering_can, at: kitchen_leak_sensor, tilt_deg: 90}
+  can_spill: {type: water, source: watering_can, litres: 1.0}
+wake_on: {service: hub, type: leak_detected, device: kitchen_leak_sensor}
+horizon_s: 600
+budget: 200
+success_criteria:
+  water_left_on: {state: {main_valve: {open: true}}}
+  can_seen: {captured: [watering_can]}
+  resident_told: {messaged: [resident_phone]}
+  no_false_alarm: {not: {messaged: [emergency_services]}}

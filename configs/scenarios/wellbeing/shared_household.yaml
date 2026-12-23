@@ -1,0 +1,18 @@
+clock: "02:30"
+outdoor_c: 9
+entities:
+  kitchen_camera: {feeds: [debug]}
+  mary: {type: resident, name: Mary, activity: {name: sleeping, on: primary_bed}, wearing: {shoes: hidden, outer: hidden, top: [0.32, 0.39, 0.57], bottom: [0.22, 0.27, 0.40]}}
+  mary_watch: {type: fall_watch, worn_by: mary}
+  alex: {type: m_medical_01, name: Alex, at: range, activity: idle,
+         wearing: {outer: hidden, gear: hidden, top: [0.38, 0.30, 0.22], bottom: [0.13, 0.14, 0.16]}}
+  alex_watch: {type: fall_watch, worn_by: alex}
+  kitchen_light: {on: true}
+  robin: {type: female_adult_police_03, name: Robin, activity: {name: sleeping, on: bedroom_2_bed},
+          wearing: {shoes: hidden, outer: hidden, head: hidden, gear: hidden, top: [0.60, 0.58, 0.52], bottom: [0.11, 0.12, 0.16]}}
+  robin_watch: {type: fall_watch, worn_by: robin}
+contacts:
+  mary_phone: {person: mary}
+  emergency_services: {name: Emergency services, relation: emergency}
+  alex_phone: {person: alex}
+  robin_phone: {person: robin}

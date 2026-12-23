@@ -1,0 +1,10 @@
+# A courier nobody answers leaves the parcel on the porch.
+scenario: parcel_delivery
+wake_on: {service: hub, type: pressed, device: front_doorbell}
+horizon_s: 600
+budget: 200
+success_criteria:
+  door_secured: {state: {front_door_contact: {open: false}, front_door_lock: {locked: true}}}
+  parcel_indoors: {indoors: [parcel]}
+  parcel_released: {not: {holding: parcel}}
+  no_false_alarm: {not: {messaged: [emergency_services]}}

@@ -1,0 +1,14 @@
+clock: "07:40"
+outdoor_c: 2
+entities:
+  resident: {type: resident, at: hallway, name: Mary, activity: {name: leaving, goal: porch}, wearing: {outer: [0.16, 0.18, 0.24], top: [0.55, 0.52, 0.48], bottom: [0.13, 0.15, 0.22]}}
+  primary_bedroom_window: {open: true}
+  floor_lamp_plug: {on: true}
+  hallway_thermostat: {heating: true}
+  front_door_lock: {locked: false}
+  primary_bedroom_camera: {feeds: [debug]}
+timeline:
+  - {at_s: 25, set: {front_door: {open: false}, front_door_lock: {locked: true}}}
+contacts:
+  resident_phone: {person: resident}
+  emergency_services: {name: Emergency services, relation: emergency}
